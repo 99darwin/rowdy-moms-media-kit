@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Rowdy Moms San Diego — Media Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Sans:wght@300;400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --rowdy-rose: #E0A0A0;
+    --bow-pink:   #F48FB6;
+    --saddle-tan: #A07559;
+    --espresso:   #3A2620;
+    --cream:      #FDF4EC;
+    --blush:      #FBE2E2;
+    --mauve:      #C9A4BE;
+    --sage:       #B7B79B;
+    --sunset:     #E8896A;
+    --ink-60:     #6B5852;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--cream);color:var(--espresso);font-family:"DM Sans","Poppins",system-ui,-apple-system,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+  body{padding:64px 24px 96px}
+  .wrap{max-width:1120px;margin:0 auto}
+
+  h1,h2,h3,h4{font-family:"Fraunces","Lora","Playfair Display",Georgia,serif;color:var(--espresso);font-weight:600;letter-spacing:-0.01em}
+  h1{font-size:clamp(2.8rem,6.5vw,5rem);line-height:1;font-weight:800;letter-spacing:-0.03em}
+  h2{font-size:2.25rem;margin-bottom:8px;font-weight:600}
+  h3{font-size:1.25rem;font-weight:600}
+  h4{font-size:1.05rem;font-weight:600}
+  .script{font-family:"Caveat",cursive;font-weight:700}
+  .eyebrow{font-family:"DM Sans",sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:0.18em;font-size:0.75rem;color:var(--saddle-tan)}
+  p{color:var(--ink-60);max-width:62ch}
+  a{color:var(--espresso)}
+
+  /* ── COVER / HERO ───────────────────── */
+  .cover{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:start;padding-bottom:56px;border-bottom:1px solid var(--blush)}
+  @media(max-width:680px){.cover{grid-template-columns:1fr;gap:32px}}
+  .cover .eyebrow{display:block;margin-bottom:16px}
+  .cover h1 .script{color:var(--bow-pink);font-size:1.05em;display:inline-block;transform:translateY(-4px) rotate(-3deg)}
+  .cover .tagline{font-family:"Caveat",cursive;font-size:1.7rem;color:var(--saddle-tan);margin-top:12px;transform:rotate(-1deg);display:inline-block}
+  .cover .pitch{margin-top:20px;font-size:1.08rem;max-width:54ch}
+  .cover .meta{margin-top:24px;display:flex;gap:24px;flex-wrap:wrap;font-size:0.85rem;color:var(--ink-60)}
+  .cover .meta strong{color:var(--espresso);font-weight:600}
+
+  .logo-card{background:url('media/misc/founders-cocktails.jpg') center 22%/cover,var(--rowdy-rose);border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:16px;aspect-ratio:1/1;position:relative;overflow:hidden;box-shadow:0 18px 40px -24px rgba(58,38,32,.4)}
+  .logo-card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.18),transparent 60%);pointer-events:none}
+  .logo-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(58,38,32,.55));pointer-events:none}
+  .logo-caption{position:relative;z-index:2;color:#fff;text-align:center;font-family:"Caveat","Lora",cursive;font-size:1.1rem;line-height:1;text-shadow:0 1px 3px rgba(0,0,0,.5);transform:rotate(-1deg)}
+  .logo-caption small{display:block;font-family:"DM Sans","Poppins",sans-serif;font-size:0.6rem;letter-spacing:0.24em;text-transform:uppercase;margin-top:6px;font-weight:500;transform:rotate(1deg);opacity:0.95}
+  .bow{position:absolute;top:18px;right:24px;transform:rotate(12deg);width:54px;height:40px}
+  .bow svg{width:100%;height:100%;display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.15))}
+  .bow-inline{display:inline-block;width:0.95em;height:0.72em;vertical-align:-0.06em;margin:0 0.08em}
+  .bow-inline svg{width:100%;height:100%;display:block}
+
+  /* ── HERO STATS BAND ────────────────── */
+  .headline-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+  @media(max-width:680px){.headline-stats{grid-template-columns:1fr}}
+  .stat-hero{background:#fff;border:1px solid var(--blush);border-radius:20px;padding:24px 28px}
+  .stat-hero .num{font-family:"Fraunces",serif;font-weight:800;font-size:2.6rem;line-height:1;letter-spacing:-0.02em;color:var(--espresso)}
+  .stat-hero .num em{font-style:italic;font-weight:600;color:var(--bow-pink);font-size:0.85em}
+  .stat-hero .label{margin-top:8px;font-size:0.85rem;color:var(--ink-60)}
+  .stat-hero .delta{display:inline-block;margin-top:8px;font-size:0.75rem;font-weight:600;color:#1f7a4f;background:#E6F4EC;padding:3px 10px;border-radius:999px}
+  .stat-hero .delta.down{color:#A05547;background:#FBE9E2}
+
+  /* ── SECTIONS ───────────────────────── */
+  section{padding:64px 0;border-bottom:1px solid var(--blush);page-break-inside:avoid;break-inside:avoid}
+  section:last-child{border-bottom:0}
+  .section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:32px;gap:24px;flex-wrap:wrap}
+  .section-head .script{color:var(--bow-pink);font-size:1.65rem;transform:rotate(-2deg)}
+
+  /* ── AUDIENCE / DEMO ────────────────── */
+  .demo-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media(max-width:680px){.demo-grid{grid-template-columns:1fr}}
+  .demo-card{background:#fff;border:1px solid var(--blush);border-radius:20px;padding:28px}
+  .demo-card h4{margin-bottom:18px;display:flex;align-items:baseline;gap:10px}
+  .demo-card h4 .script{color:var(--bow-pink);font-size:1.1rem}
+  .bar-row{display:grid;grid-template-columns:90px 1fr 48px;gap:12px;align-items:center;margin-bottom:10px}
+  .bar-row:last-child{margin-bottom:0}
+  .bar-row .lbl{font-size:0.9rem;color:var(--espresso);font-weight:500}
+  .bar-row .pct{font-size:0.85rem;font-weight:600;color:var(--ink-60);text-align:right;font-family:ui-monospace,Menlo,monospace}
+  .bar{height:8px;border-radius:999px;background:var(--blush);overflow:hidden;position:relative}
+  .bar::after{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--w,0%);background:linear-gradient(90deg,var(--rowdy-rose),var(--bow-pink));border-radius:999px}
+  .bar.tan::after{background:linear-gradient(90deg,var(--saddle-tan),var(--sunset))}
+  .bar.mauve::after{background:linear-gradient(90deg,var(--mauve),var(--bow-pink))}
+
+  /* ── REACH / DETAIL STATS ───────────── */
+  .reach-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media(max-width:680px){.reach-grid{grid-template-columns:repeat(2,1fr)}}
+  .reach-card{background:var(--cream);border:1px dashed var(--blush);border-radius:16px;padding:20px}
+  .reach-card .num{font-family:"Fraunces",serif;font-weight:700;font-size:1.7rem;line-height:1;letter-spacing:-0.02em}
+  .reach-card .lbl{font-size:0.78rem;color:var(--ink-60);margin-top:8px;text-transform:uppercase;letter-spacing:0.08em}
+  .reach-card .delta{display:inline-block;margin-top:6px;font-size:0.72rem;font-weight:600;color:#1f7a4f}
+  .reach-card .delta.down{color:#A05547}
+
+  /* ── CONTENT MIX ────────────────────── */
+  .content-mix{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center}
+  @media(max-width:680px){.content-mix{grid-template-columns:1fr}}
+  .donut{width:220px;height:220px;margin:0 auto;position:relative}
+  .donut svg{width:100%;height:100%;transform:rotate(-90deg)}
+  .donut .center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  .donut .center .num{font-family:"Fraunces",serif;font-weight:800;font-size:1.8rem;line-height:1}
+  .donut .center .lbl{font-size:0.7rem;text-transform:uppercase;letter-spacing:0.18em;color:var(--saddle-tan);margin-top:4px}
+  .legend{display:flex;flex-direction:column;gap:14px}
+  .legend .row{display:flex;align-items:baseline;gap:12px;font-size:0.95rem}
+  .legend .dot{width:14px;height:14px;border-radius:4px;flex-shrink:0;position:relative;top:2px}
+  .legend .row strong{font-family:"Fraunces",serif;font-weight:700;color:var(--espresso);margin-left:auto;font-variant-numeric:tabular-nums}
+
+  /* ── TIERS ──────────────────────────── */
+  .tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media(max-width:1100px){.tiers{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.tiers{grid-template-columns:1fr}}
+  .tiers.three{grid-template-columns:repeat(3,1fr)}
+  @media(max-width:1100px){.tiers.three{grid-template-columns:1fr}}
+  .tier{background:#fff;border:1px solid var(--blush);border-radius:20px;padding:24px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+  .tier.featured{background:linear-gradient(135deg,var(--rowdy-rose),var(--bow-pink));color:#fff;border-color:transparent}
+  .tier.featured h3,.tier.featured h4,.tier.featured .price{color:#fff}
+  .tier.featured p,.tier.featured li{color:#FBE2E2}
+  .tier.featured .eyebrow{color:#FBE2E2}
+  .tier.featured li::before{filter:brightness(1.4)}
+  .tier .eyebrow{display:block;margin-bottom:8px}
+  .tier h3{font-size:1.25rem;margin-bottom:6px;letter-spacing:-0.01em}
+  .tier .sub{font-size:0.85rem;color:var(--ink-60);margin-bottom:16px;min-height:42px}
+  .tier.featured .sub{color:#FBE2E2}
+  .tier .price{font-family:"Fraunces",serif;font-weight:700;font-size:1.5rem;color:var(--espresso);margin-bottom:16px;letter-spacing:-0.01em}
+  .tier .price small{font-size:0.78rem;font-weight:400;color:var(--ink-60);display:block;margin-top:2px;letter-spacing:0;font-family:"DM Sans",sans-serif}
+  .tier.featured .price small{color:#FBE2E2}
+  .tier ul{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
+  .tier li{padding-left:18px;position:relative;font-size:0.84rem;color:var(--espresso);line-height:1.4}
+  .tier li::before{content:"";position:absolute;left:0;top:0.5em;width:8px;height:8px;border-radius:50%;background:var(--bow-pink);box-shadow:0 0 0 2px var(--blush)}
+  .tier.featured li::before{background:#fff;box-shadow:0 0 0 2px rgba(255,255,255,0.4)}
+  .tier .ribbon{position:absolute;top:18px;right:-34px;transform:rotate(35deg);background:var(--espresso);color:#fff;font-size:0.6rem;letter-spacing:0.18em;padding:4px 36px;text-transform:uppercase;font-weight:600;z-index:2}
+  .tier .audience{font-size:0.78rem;color:var(--saddle-tan);font-style:italic;margin-top:auto;padding-top:12px;border-top:1px dashed var(--blush)}
+  .tier.featured .audience{color:#fff;border-top-color:rgba(255,255,255,.3)}
+
+  /* ── ADD-ONS GRID ───────────────────── */
+  .addons{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+  @media(max-width:680px){.addons{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:480px){.addons{grid-template-columns:1fr}}
+  .addon{background:var(--cream);border:1px dashed var(--blush);border-radius:14px;padding:16px 18px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  .addon .name{font-size:0.88rem;color:var(--espresso);font-weight:500}
+  .addon .price{font-family:"Fraunces",serif;font-weight:600;font-size:0.95rem;color:var(--bow-pink);white-space:nowrap}
+
+  /* ── CASE STUDY / EVENT ─────────────── */
+  .case{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;align-items:center}
+  @media(max-width:680px){.case{grid-template-columns:1fr}}
+  .case-photo{aspect-ratio:4/3;border-radius:20px;background:url('media/maya_gray/bash-group.jpeg') center/cover,linear-gradient(135deg,var(--rowdy-rose),var(--bow-pink));position:relative;overflow:hidden;box-shadow:0 18px 40px -24px rgba(58,38,32,.4)}
+  .case-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(58,38,32,.35));pointer-events:none}
+  .case-photo .credit{position:absolute;bottom:14px;left:16px;right:16px;color:#fff;font-family:"Caveat","Lora",cursive;font-size:1.2rem;text-shadow:0 1px 3px rgba(0,0,0,.5);z-index:2}
+  .case-photo .credit small{display:block;font-family:"DM Sans","Poppins",sans-serif;font-size:0.65rem;letter-spacing:0.18em;text-transform:uppercase;opacity:0.85;font-weight:500;margin-top:2px}
+  .case h3{font-size:1.75rem;margin-bottom:8px}
+  .case .stats-inline{display:flex;gap:24px;margin-top:18px;flex-wrap:wrap}
+  .case .stats-inline div{}
+  .case .stats-inline .num{font-family:"Fraunces",serif;font-weight:700;font-size:1.4rem;color:var(--espresso);line-height:1}
+  .case .stats-inline .lbl{font-size:0.75rem;color:var(--ink-60);text-transform:uppercase;letter-spacing:0.1em;margin-top:4px}
+
+  /* ── TOP CONTENT ROW ────────────────── */
+  .top-content{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
+  @media(max-width:680px){.top-content{grid-template-columns:repeat(2,1fr)}}
+  .post-wrap{display:flex;flex-direction:column;gap:8px}
+  .post{aspect-ratio:9/16;border-radius:14px;overflow:hidden;background-color:#000;background-size:cover;background-position:bottom center;background-repeat:no-repeat;box-shadow:0 10px 24px -18px rgba(58,38,32,.5)}
+  .post.p1{background-image:url('media/reel_thumbs/reel-200k.jpeg')}
+  .post.p2{background-image:url('media/reel_thumbs/reel-77k.jpeg')}
+  .post.p3{background-image:url('media/reel_thumbs/reel-56k.jpeg')}
+  .post.p4{background-image:url('media/reel_thumbs/reel-27k.jpeg')}
+  .post-meta{font-size:0.78rem;color:var(--ink-60);line-height:1.35;padding:0 2px}
+  .post-meta strong{display:block;font-family:"Fraunces","Lora",serif;font-weight:700;color:var(--espresso);font-size:0.95rem;letter-spacing:-0.01em}
+
+  /* ── BRAND SHOOT STRIP ──────────────── */
+  .shoot-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:24px}
+  @media(max-width:680px){.shoot-strip{grid-template-columns:repeat(3,1fr)}}
+  .shoot-strip .thumb{aspect-ratio:3/4;border-radius:10px;background-size:cover;background-position:center;background-color:var(--rowdy-rose);box-shadow:0 8px 20px -16px rgba(58,38,32,.4)}
+
+  /* ── EVENT DETAIL STRIP ─────────────── */
+  .event-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+  @media(max-width:680px){.event-strip{grid-template-columns:repeat(2,1fr)}}
+  .event-strip .thumb{aspect-ratio:3/4;border-radius:12px;background-size:cover;background-position:center;background-color:var(--blush);box-shadow:0 10px 24px -18px rgba(58,38,32,.4);position:relative;overflow:hidden}
+  .event-strip .thumb .label{position:absolute;bottom:8px;left:10px;right:10px;color:#fff;font-family:"Caveat","Lora",cursive;font-size:1rem;line-height:1;text-shadow:0 1px 3px rgba(0,0,0,.6);z-index:2}
+  .event-strip .thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(58,38,32,.45));z-index:1;pointer-events:none}
+
+  /* ── PARTNERS CLOUD ─────────────────── */
+  .partners{margin-top:24px;padding:20px;background:var(--cream);border:1px dashed var(--blush);border-radius:16px}
+  .partners-label{font-family:"DM Sans","Poppins",sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:0.18em;font-size:0.7rem;color:var(--saddle-tan);margin-bottom:10px;display:block}
+  .partners-list{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .partners-list .pill{background:#fff;border:1px solid var(--blush);color:var(--espresso);font-size:0.78rem;padding:5px 12px}
+  .partners-list .more{color:var(--saddle-tan);font-style:italic;font-size:0.8rem;margin-left:4px}
+
+  /* ── FOOTER / CONTACT ───────────────── */
+  .contact{background:var(--espresso);color:var(--cream);border-radius:24px;padding:48px;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:end;margin-top:32px}
+  @media(max-width:680px){.contact{grid-template-columns:1fr;padding:32px}}
+  .contact h2{color:var(--cream);font-size:2.4rem}
+  .contact .script{color:var(--bow-pink);font-size:1.5rem;display:block;margin-bottom:12px}
+  .contact p{color:var(--blush);max-width:42ch}
+  .contact-list{display:flex;flex-direction:column;gap:14px}
+  .contact-list a{display:flex;align-items:center;gap:12px;color:var(--cream);text-decoration:none;font-size:1.05rem;padding:14px 18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;transition:background .15s ease}
+  .contact-list a:hover{background:rgba(255,255,255,.12)}
+  .contact-list a .icon{font-size:1.2rem;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;color:var(--bow-pink)}
+  .contact-list a .icon svg{width:18px;height:18px;display:block}
+  .contact-list a .placeholder-tag{margin-left:auto;font-size:0.65rem;background:var(--bow-pink);color:var(--espresso);padding:2px 8px;border-radius:6px;letter-spacing:0.1em;text-transform:uppercase;font-weight:600}
+
+  footer{margin-top:48px;text-align:center;color:var(--ink-60);font-size:0.82rem}
+  footer .script{color:var(--bow-pink);font-size:1.3rem;display:block;margin-bottom:4px}
+
+  /* ── EMOJI (twemoji rendering) ──────── */
+  img.emoji{height:1em;width:1em;margin:0 .05em 0 .1em;vertical-align:-0.1em;display:inline-block}
+  .bow img.emoji{height:1em;width:1em}
+
+  .pill{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;background:var(--blush);color:var(--espresso);font-size:0.75rem;font-weight:500}
+  .pill.tan{background:rgba(160,117,89,.15);color:var(--saddle-tan)}
+
+  /* ── PRINT ──────────────────────────── */
+  @media print{
+    @page{size:Letter;margin:0.35in}
+    body{padding:0;background:#fff;font-size:11.5px;line-height:1.45}
+    .wrap{max-width:none}
+    h1{font-size:3rem}
+    h2{font-size:1.7rem}
+    h3{font-size:1.05rem}
+    /* Force desktop multi-column layouts in print */
+    .cover{grid-template-columns:1.4fr 1fr;gap:20px;padding-bottom:24px;align-items:start}
+    .logo-card{max-height:2.7in}
+    .headline-stats{grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+    .demo-grid{grid-template-columns:1fr 1fr;gap:10px}
+    .reach-grid{grid-template-columns:repeat(4,1fr);gap:8px}
+    .content-mix{grid-template-columns:1.1fr 1fr;gap:14px}
+    .top-content{grid-template-columns:repeat(4,1fr);gap:8px}
+    .shoot-strip{grid-template-columns:repeat(6,1fr);gap:6px}
+    .case{grid-template-columns:1fr 1.1fr;gap:18px}
+    .tiers{grid-template-columns:repeat(2,1fr);gap:10px}
+    .tiers.three{grid-template-columns:repeat(3,1fr);gap:10px}
+    .contact{grid-template-columns:1.3fr 1fr;padding:24px}
+    .addons{grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+    /* Tight spacing */
+    section{padding:18px 0;border-bottom:1px solid var(--blush)}
+    .section-head{margin-bottom:16px}
+    .stat-hero{padding:14px 16px}
+    .demo-card,.tier{padding:16px}
+    .reach-card,.addon{padding:10px 12px}
+    .case-photo{aspect-ratio:4/3;max-height:3.2in}
+    .logo-card{padding:24px 16px;aspect-ratio:1/1}
+    .donut{width:160px;height:160px}
+    /* Avoid mid-element breaks, but DO NOT force whole sections onto their own page */
+    .stat-hero,.demo-card,.reach-card,.tier,.contact-list a,.addon,.thumb,.post{break-inside:avoid;page-break-inside:avoid}
+    .case,.content-mix,.contact{break-inside:avoid;page-break-inside:avoid}
+    .shoot-strip{break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid;page-break-after:avoid}
+    a{color:inherit;text-decoration:none}
+    /* iOS PDF previewers rasterize soft box-shadows as hard rectangular halos around image cards. Strip in print. */
+    .logo-card,.post,.case-photo,.shoot-strip .thumb,.event-strip .thumb{box-shadow:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- Reusable SVG bow (for PDF compatibility — no emoji font on print servers) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="bow" viewBox="0 0 64 48">
+    <ellipse cx="14" cy="22" rx="14" ry="11" fill="#F48FB6"/>
+    <ellipse cx="50" cy="22" rx="14" ry="11" fill="#F48FB6"/>
+    <ellipse cx="14" cy="22" rx="9" ry="6.5" fill="#FBE2E2" fill-opacity="0.55"/>
+    <ellipse cx="50" cy="22" rx="9" ry="6.5" fill="#FBE2E2" fill-opacity="0.55"/>
+    <path d="M22 30 L 18 46 L 28 42 Z" fill="#F48FB6"/>
+    <path d="M42 30 L 46 46 L 36 42 Z" fill="#F48FB6"/>
+    <rect x="25" y="13" width="14" height="18" rx="3" fill="#E0A0A0"/>
+    <rect x="27" y="15" width="3" height="14" rx="1" fill="#FBE2E2" fill-opacity="0.5"/>
+  </symbol>
+</svg>
+
+<div class="wrap">
+
+  <!-- ── COVER ─────────────────────────── -->
+  <header class="cover">
+    <div>
+      <span class="eyebrow">Media kit · v1 · May 2026</span>
+      <h1>Rowdy Moms <span class="bow-inline"><svg><use href="#bow"/></svg></span><br/>San Diego.</h1>
+      <span class="tagline">just two mamas + a whole lot of espresso martinis</span>
+      <p class="pitch">A judgment-free San Diego mom community where millennial mamas trade preschool drop-off chaos for matcha walks, beach hangs, and reels that go off. Over a million views a month and still climbing — the audience brands want to be in front of.</p>
+      <div class="meta">
+        <span><strong>@rowdyymoms</strong> · Instagram</span>
+        <span><strong>San Diego</strong> · CA</span>
+        <span><strong>Est.</strong> 2024</span>
+      </div>
+    </div>
+    <div class="logo-card" aria-label="The two founding moms">
+      <span class="bow" aria-hidden="true"><svg><use href="#bow"/></svg></span>
+      <div class="logo-caption">the founding moms<small>two mamas · one camera · all the martinis</small></div>
+    </div>
+  </header>
+
+  <!-- ── HEADLINE STATS ─────────────────── -->
+  <div class="headline-stats">
+    <div class="stat-hero">
+      <div class="num">1.03<em>M</em></div>
+      <div class="label">Views · last 30 days</div>
+      <span class="delta">+59% reach MoM</span>
+    </div>
+    <div class="stat-hero">
+      <div class="num">428<em>K</em></div>
+      <div class="label">Accounts reached · last 30 days</div>
+      <span class="delta">+59.5% vs prior 30</span>
+    </div>
+    <div class="stat-hero">
+      <div class="num">90.3<em>%</em></div>
+      <div class="label">Women in the audience</div>
+      <span class="delta">25–44 = 82.7% of total</span>
+    </div>
+  </div>
+
+  <!-- ── AUDIENCE ───────────────────────── -->
+  <section>
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">01 — Who's watching</span>
+        <h2>Audience snapshot</h2>
+      </div>
+      <span class="script">millennial moms, mostly San Diego</span>
+    </div>
+
+    <div class="demo-grid">
+      <!-- Age -->
+      <div class="demo-card">
+        <h4>Age <span class="script">where the money is</span></h4>
+        <div class="bar-row"><span class="lbl">25–34</span><span class="bar" style="--w:42.6%"></span><span class="pct">42.6%</span></div>
+        <div class="bar-row"><span class="lbl">35–44</span><span class="bar" style="--w:40.1%"></span><span class="pct">40.1%</span></div>
+        <div class="bar-row"><span class="lbl">45–54</span><span class="bar tan" style="--w:8.7%"></span><span class="pct">8.7%</span></div>
+        <div class="bar-row"><span class="lbl">55–64</span><span class="bar tan" style="--w:4.4%"></span><span class="pct">4.4%</span></div>
+        <p style="margin-top:16px;font-size:0.85rem"><strong style="color:var(--espresso)">82.7%</strong> in core 25–44 — peak millennial-mom purchasing power.</p>
+      </div>
+
+      <!-- Gender -->
+      <div class="demo-card">
+        <h4>Gender <span class="script">obviously</span></h4>
+        <div class="bar-row"><span class="lbl">Women</span><span class="bar mauve" style="--w:90.3%"></span><span class="pct">90.3%</span></div>
+        <div class="bar-row"><span class="lbl">Men</span><span class="bar tan" style="--w:9.7%"></span><span class="pct">9.7%</span></div>
+        <p style="margin-top:16px;font-size:0.85rem"><strong style="color:var(--espresso)">~9 in 10</strong> followers are women — the household-decision-maker demographic for most consumer categories.</p>
+      </div>
+
+      <!-- Geo: Countries -->
+      <div class="demo-card">
+        <h4>Top countries <span class="script">US-heavy</span></h4>
+        <div class="bar-row"><span class="lbl">USA</span><span class="bar" style="--w:73.7%"></span><span class="pct">73.7%</span></div>
+        <div class="bar-row"><span class="lbl">Canada</span><span class="bar tan" style="--w:8.4%"></span><span class="pct">8.4%</span></div>
+        <div class="bar-row"><span class="lbl">Australia</span><span class="bar tan" style="--w:6.1%"></span><span class="pct">6.1%</span></div>
+        <div class="bar-row"><span class="lbl">UK</span><span class="bar tan" style="--w:4.9%"></span><span class="pct">4.9%</span></div>
+        <p style="margin-top:16px;font-size:0.85rem">Domestic-first with healthy English-speaking spillover into AU/CA/UK.</p>
+      </div>
+
+      <!-- Geo: Cities -->
+      <div class="demo-card">
+        <h4>Top cities <span class="script">San Diego = #1</span></h4>
+        <div class="bar-row"><span class="lbl">San Diego</span><span class="bar" style="--w:100%"></span><span class="pct">2.3%</span></div>
+        <div class="bar-row"><span class="lbl">New York</span><span class="bar mauve" style="--w:48%"></span><span class="pct">1.1%</span></div>
+        <div class="bar-row"><span class="lbl">Los Angeles</span><span class="bar mauve" style="--w:43%"></span><span class="pct">1.0%</span></div>
+        <div class="bar-row"><span class="lbl">Melbourne</span><span class="bar tan" style="--w:35%"></span><span class="pct">0.8%</span></div>
+        <p style="margin-top:16px;font-size:0.85rem">San Diego concentration is unusually high for an IG audience this size — local activations land.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── REACH + GROWTH ─────────────────── -->
+  <section>
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">02 — Reach & growth</span>
+        <h2>The numbers</h2>
+      </div>
+      <span class="script">last 30 days · Apr 21–May 20</span>
+    </div>
+
+    <div class="reach-grid" style="margin-bottom:20px">
+      <div class="reach-card">
+        <div class="num">1,034,889</div>
+        <div class="lbl">Views</div>
+        <span class="delta">High-performing posts at 200K+</span>
+      </div>
+      <div class="reach-card">
+        <div class="num">428,104</div>
+        <div class="lbl">Accounts reached</div>
+        <span class="delta">+59.5% vs prior 30 days</span>
+      </div>
+      <div class="reach-card">
+        <div class="num">46,200</div>
+        <div class="lbl">Interactions</div>
+        <span class="delta">likes · comments · shares · saves</span>
+      </div>
+      <div class="reach-card">
+        <div class="num">989</div>
+        <div class="lbl">New followers</div>
+        <span class="delta">organic, last 30 days</span>
+      </div>
+      <div class="reach-card">
+        <div class="num">13,293</div>
+        <div class="lbl">Profile visits</div>
+        <span class="delta">+66.6% vs prior 30 days</span>
+      </div>
+      <div class="reach-card">
+        <div class="num">14,273</div>
+        <div class="lbl">Profile activity</div>
+        <span class="delta">+55.9% vs prior 30 days</span>
+      </div>
+      <div class="reach-card">
+        <div class="num">72.3%</div>
+        <div class="lbl">Non-follower reach</div>
+        <span class="delta">discovery-heavy distribution</span>
+      </div>
+      <div class="reach-card">
+        <div class="num">191</div>
+        <div class="lbl">Pieces of content</div>
+        <span class="delta">posts · reels · stories shipped</span>
+      </div>
+    </div>
+
+    <p style="font-size:0.92rem;max-width:72ch"><strong style="color:var(--espresso)">Why 72.3% non-follower reach matters:</strong> nearly three quarters of every view comes from people who don't follow yet — meaning brand content rides Instagram's discovery surfaces, not just an existing follower base. That's the difference between a sponsorship and an introduction to a new market.</p>
+  </section>
+
+  <!-- ── CONTENT MIX ────────────────────── -->
+  <section>
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">03 — Content</span>
+        <h2>What's driving views</h2>
+      </div>
+      <span class="script">reels carry the show</span>
+    </div>
+
+    <div class="content-mix" style="margin-bottom:32px">
+      <div class="donut" aria-label="Content mix donut chart">
+        <svg viewBox="0 0 36 36">
+          <!-- Background ring -->
+          <circle cx="18" cy="18" r="15.915" fill="none" stroke="#FBE2E2" stroke-width="4"/>
+          <!-- Reels 58.2% -->
+          <circle cx="18" cy="18" r="15.915" fill="none" stroke="#F48FB6" stroke-width="4"
+                  stroke-dasharray="58.2 41.8" stroke-dashoffset="0"/>
+          <!-- Posts 29.2% (offset by reels) -->
+          <circle cx="18" cy="18" r="15.915" fill="none" stroke="#A07559" stroke-width="4"
+                  stroke-dasharray="29.2 70.8" stroke-dashoffset="-58.2"/>
+          <!-- Stories 12.7% -->
+          <circle cx="18" cy="18" r="15.915" fill="none" stroke="#C9A4BE" stroke-width="4"
+                  stroke-dasharray="12.7 87.3" stroke-dashoffset="-87.4"/>
+        </svg>
+        <div class="center">
+          <div class="num">1.03M</div>
+          <div class="lbl">total views</div>
+        </div>
+      </div>
+
+      <div class="legend">
+        <div class="row"><span class="dot" style="background:var(--bow-pink)"></span> Reels <strong>58.2%</strong></div>
+        <div class="row"><span class="dot" style="background:var(--saddle-tan)"></span> Posts <strong>29.2%</strong></div>
+        <div class="row"><span class="dot" style="background:var(--mauve)"></span> Stories <strong>12.7%</strong></div>
+        <p style="margin-top:8px;font-size:0.88rem">Reels are the engine. Branded integrations into existing-style reels outperform standalone product placements 2-to-1 in our experience.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-bottom:4px;font-size:1.1rem">Top-performing posts <span class="script" style="color:var(--bow-pink);font-size:1.4rem;margin-left:8px">last 30 days</span></h3>
+    <p style="font-size:0.85rem;margin-bottom:8px">One post pulled <strong style="color:var(--espresso)">200K views in a single drop.</strong> Engagement metrics shown on the cards below are pulled straight from Instagram Insights.</p>
+    <div class="top-content">
+      <div class="post-wrap">
+        <div class="post p1" aria-label="200K-view reel screenshot"></div>
+        <div class="post-meta"><strong>Mom-in-30s relatability</strong>Apr 28 · 200K views</div>
+      </div>
+      <div class="post-wrap">
+        <div class="post p2" aria-label="77K-view reel screenshot"></div>
+        <div class="post-meta"><strong>Mother's Day reframe</strong>May 10 · 77K views</div>
+      </div>
+      <div class="post-wrap">
+        <div class="post p3" aria-label="56K-view reel screenshot"></div>
+        <div class="post-meta"><strong>Mom-trend reframe</strong>Apr 29 · 56K views</div>
+      </div>
+      <div class="post-wrap">
+        <div class="post p4" aria-label="27K-view reel screenshot"></div>
+        <div class="post-meta"><strong>Mom group out</strong>May 10 · 27K views</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CASE STUDY / EVENT ─────────────── -->
+  <section>
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">04 — IRL</span>
+        <h2>Events that hit</h2>
+      </div>
+      <span class="script">we don't just post — we show up</span>
+    </div>
+
+    <div class="case">
+      <div class="case-photo" aria-label="Rowdy Moms Mother's Day Bash group photo">
+        <div class="credit">Mother's Day Bash · May 2026<small>by Maya Gray Photography</small></div>
+      </div>
+      <div>
+        <span class="eyebrow">Case study · Mother's Day Bash</span>
+        <h3>Mother's Day Bash 2026</h3>
+        <p>A full-production San Diego event — pink bouncy castle, balloon arch, branded swag bags, a curated raffle, custom signage, and pro coverage by <strong>Maya Gray Photography</strong>. Brand activations from food, beauty, baby, and wellness partners stacked the swag bags and the raffle.</p>
+        <div class="stats-inline">
+          <div>
+            <div class="num">~70</div>
+            <div class="lbl">Attendees · 1 event</div>
+          </div>
+          <div>
+            <div class="num">20+</div>
+            <div class="lbl">Brand partners activated</div>
+          </div>
+          <div>
+            <div class="num">Pro</div>
+            <div class="lbl">Photography included in tiers 2+</div>
+          </div>
+        </div>
+        <div style="margin-top:18px">
+          <span class="pill">San Diego</span>
+          <span class="pill tan">Brand-hosted</span>
+          <span class="pill mauve">Bouncy castle</span>
+          <span class="pill">Swag bags + raffle</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="partners">
+      <span class="partners-label">Past partners include</span>
+      <div class="partners-list">
+        <span class="pill">Popup Bagels</span>
+        <span class="pill">Mustela</span>
+        <span class="pill">Magic Mind</span>
+        <span class="pill">Wonderfold Wagon</span>
+        <span class="pill">Infantino Baby</span>
+        <span class="pill">Goodonya</span>
+        <span class="pill">Happy Wolf Snacks</span>
+        <span class="pill">Beekeepers</span>
+        <span class="pill">Saint James Tea</span>
+        <span class="pill">Araza Beauty</span>
+        <span class="pill">Call of Beauty Medspa</span>
+        <span class="pill">The Sugaring Place</span>
+        <span class="more">+ many more across food, beauty, baby, and wellness</span>
+      </div>
+    </div>
+
+    <div class="event-strip">
+      <div class="thumb" style="background-image:url('media/maya_gray/bash-welcome.jpeg')"><div class="label">Custom signage</div></div>
+      <div class="thumb" style="background-image:url('media/maya_gray/bash-bagels.jpeg')"><div class="label">Brand activation · Popup Bagels</div></div>
+      <div class="thumb" style="background-image:url('media/maya_gray/bash-totes.jpeg')"><div class="label">Branded merch · Rowdy Moms totes</div></div>
+      <div class="thumb" style="background-image:url('media/maya_gray/bash-swag-sign.jpeg')"><div class="label">Swag bag sponsors</div></div>
+    </div>
+
+    <div class="shoot-strip-wrap">
+    <h3 class="shoot-strip-head" style="margin-top:40px;margin-bottom:4px;font-size:1.15rem">Brand shoot moodboards <span class="script" style="color:var(--bow-pink);font-size:1.4rem;margin-left:8px">two visual worlds</span></h3>
+    <p style="font-size:0.85rem;margin-bottom:14px">We can deliver in two distinct moods depending on the partner — choose your aesthetic.</p>
+
+    <div style="font-family:'DM Sans','Poppins',sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:0.14em;font-size:0.72rem;color:var(--saddle-tan);margin-bottom:6px">Mood 01 · Prairie + golden hour · by Wylder Photography</div>
+    <div class="shoot-strip">
+      <div class="thumb" style="background-image:url('media/wylder/strip-group.jpeg')"></div>
+      <div class="thumb" style="background-image:url('media/wylder/post-1.jpeg')"></div>
+      <div class="thumb" style="background-image:url('media/wylder/post-4.jpeg')"></div>
+      <div class="thumb" style="background-image:url('media/wylder/strip-running.jpeg')"></div>
+      <div class="thumb" style="background-image:url('media/wylder/post-3.jpeg')"></div>
+      <div class="thumb" style="background-image:url('media/wylder/post-2.jpeg')"></div>
+    </div>
+
+    <div style="font-family:'DM Sans','Poppins',sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:0.14em;font-size:0.72rem;color:var(--saddle-tan);margin-top:22px;margin-bottom:6px">Mood 02 · Studio + athleisure · by Melody Saint Amour</div>
+    <div class="shoot-strip">
+      <div class="thumb" style="background-image:url('media/melody_saint_amour/melody-1.jpeg')"></div>
+      <div class="thumb" style="background-image:url('media/melody_saint_amour/melody-4.jpeg')"></div>
+      <div class="thumb" style="background-image:url('media/melody_saint_amour/melody-3.jpeg')"></div>
+      <div class="thumb" style="background-image:url('media/melody_saint_amour/melody-5.jpeg')"></div>
+      <div class="thumb" style="background-image:url('media/melody_saint_amour/melody-2.jpeg')"></div>
+      <div class="thumb" style="background-image:url('media/melody_saint_amour/melody-6.jpeg')"></div>
+    </div>
+    </div>
+  </section>
+
+  <!-- ── EVENT SPONSORSHIP TIERS ────────── -->
+  <section>
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">05 — Work with us · events</span>
+        <h2>Event sponsorship</h2>
+      </div>
+      <span class="script">show up IRL with us</span>
+    </div>
+
+    <p style="margin-bottom:28px;max-width:72ch">Each Rowdy Moms event is a content-rich, family-friendly moment that brings the audience together IRL — and produces a week's worth of social coverage. Pick the tier that fits the activation.</p>
+
+    <div class="tiers">
+      <div class="tier">
+        <span class="eyebrow">Tier 01</span>
+        <h3>Community Vendor Partner</h3>
+        <p class="sub">A direct foot-traffic moment with the audience.</p>
+        <div class="price">$250<small>starting · per event</small></div>
+        <ul>
+          <li>Vendor table / setup space</li>
+          <li>Direct interaction with attendees</li>
+          <li>Instagram Story tag during the event</li>
+          <li>Mention in post-event recap</li>
+          <li>Flyers, samples, or promo items welcome</li>
+        </ul>
+        <div class="audience">Great for: small shops, boutiques, snacks, wellness, photographers, handmade, kids businesses, local services.</div>
+      </div>
+
+      <div class="tier">
+        <span class="eyebrow">Tier 02</span>
+        <h3>Activity Sponsor</h3>
+        <p class="sub">Sponsor the interactive thing families gather around.</p>
+        <div class="price">$500<small>starting · per event</small></div>
+        <ul>
+          <li>Premium signage at sponsored activity</li>
+          <li>Story mentions before + during the event</li>
+          <li>Vendor setup space</li>
+          <li>Tags in recap content</li>
+          <li>Branded giveaway / raffle option</li>
+        </ul>
+        <div class="audience">Great for: med spas, wellness, cafés, family products, beauty, fitness, experiential vendors.</div>
+      </div>
+
+      <div class="tier featured">
+        <span class="ribbon">Most popular</span>
+        <span class="eyebrow">Tier 03</span>
+        <h3>Featured Event Sponsor</h3>
+        <p class="sub">Real visibility + meaningful integration.</p>
+        <div class="price">$1,000<small>starting · per event</small></div>
+        <ul>
+          <li>Featured sponsor placement at event</li>
+          <li>Logo on digital flyer when applicable</li>
+          <li>Dedicated Instagram Story set</li>
+          <li>1× collaborative Reel or in-feed feature</li>
+          <li>Premium vendor activation space</li>
+          <li>Product placement in swag bags / gifting</li>
+          <li>Newsletter mention when applicable</li>
+          <li>Opportunity to speak, demo, or host</li>
+        </ul>
+        <div class="audience">Best for: hospitality, national products, wellness brands, larger local businesses, beauty + lifestyle.</div>
+      </div>
+
+      <div class="tier">
+        <span class="eyebrow">Tier 04</span>
+        <h3>Exclusive Presenting Sponsor</h3>
+        <p class="sub">Full partnership · headline visibility.</p>
+        <div class="price">$2,500+<small>starting · per event</small></div>
+        <ul>
+          <li>"Presented by" title recognition</li>
+          <li>Priority logo across all event marketing</li>
+          <li>Multiple dedicated social deliverables</li>
+          <li>Collaborative Reels + pre-event promo</li>
+          <li>Premium branded activation space</li>
+          <li>Sampling opportunities</li>
+          <li>Inclusion in press / media outreach</li>
+          <li>Custom content before, during, after</li>
+          <li>VIP gifting + takeover opportunities</li>
+          <li>Long-term integration runway</li>
+        </ul>
+        <div class="audience">Ideal for: hotels, luxury brands, tourism boards, major family / wellness brands, elevated lifestyle.</div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:40px;margin-bottom:4px;font-size:1.1rem">À la carte add-ons</h3>
+    <p style="font-size:0.85rem;margin-bottom:8px">Stack onto any tier — or build a custom package.</p>
+    <div class="addons">
+      <div class="addon"><span class="name">Swag bag inclusion</span><span class="price">$100+</span></div>
+      <div class="addon"><span class="name">Giveaway / raffle feature</span><span class="price">$150+</span></div>
+      <div class="addon"><span class="name">Additional dedicated Reel</span><span class="price">$250+</span></div>
+      <div class="addon"><span class="name">Email / newsletter spotlight</span><span class="price">$150+</span></div>
+      <div class="addon"><span class="name">Custom branded photo moment</span><span class="price">Custom</span></div>
+      <div class="addon"><span class="name">Event photography content pack</span><span class="price">Custom</span></div>
+      <div class="addon"><span class="name">Exclusive category lockout</span><span class="price">Custom</span></div>
+    </div>
+  </section>
+
+  <!-- ── BRAND & MEDIA PARTNERS ─────────── -->
+  <section>
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">06 — Work with us · brand + media</span>
+        <h2>Brand &amp; Media partnerships</h2>
+      </div>
+      <span class="script">beyond a single event</span>
+    </div>
+
+    <p style="margin-bottom:28px;max-width:72ch">For brands that want ongoing presence in the feed — not tied to a single event date — and for media partners (publications, newsletters, podcasts) looking for cross-promotion with our community.</p>
+
+    <div class="tiers three">
+      <div class="tier">
+        <span class="eyebrow">Brand · 01</span>
+        <h3>Single Campaign</h3>
+        <p class="sub">One product drop, one launch window.</p>
+        <div class="price">Inquire<small>per campaign</small></div>
+        <ul>
+          <li>1× dedicated Reel in our voice</li>
+          <li>2× Stories with link sticker</li>
+          <li>1× feed post or carousel</li>
+          <li>Usage rights · 30 days · paid social</li>
+          <li>Performance recap within 14 days</li>
+        </ul>
+        <div class="audience">Great for: launches, seasonal drops, one-off integrations.</div>
+      </div>
+
+      <div class="tier">
+        <span class="eyebrow">Brand · 02</span>
+        <h3>Content Series</h3>
+        <p class="sub">A recurring presence over 30–90 days.</p>
+        <div class="price">Inquire<small>per series</small></div>
+        <ul>
+          <li>3–5× dedicated Reels over the window</li>
+          <li>Weekly Story rotation</li>
+          <li>Newsletter inclusion</li>
+          <li>Category soft-exclusivity for the run</li>
+          <li>Usage rights · 90 days · all channels</li>
+        </ul>
+        <div class="audience">Great for: subscription brands, repeat-purchase categories, brand-building campaigns.</div>
+      </div>
+
+      <div class="tier">
+        <span class="eyebrow">Brand + Media · 03</span>
+        <h3>Long-term Partner / Media Trade</h3>
+        <p class="sub">Annual integration or cross-promotion.</p>
+        <div class="price">Custom<small>retainer · or trade</small></div>
+        <ul>
+          <li>Founding-Mother spokesperson role</li>
+          <li>Multi-event + multi-content integration</li>
+          <li>Category exclusivity within term</li>
+          <li>Media trade option (newsletters, podcasts, press)</li>
+          <li>First-look on creative direction</li>
+          <li>Usage rights · 12 months · all channels</li>
+        </ul>
+        <div class="audience">Ideal for: ambassador deals, publication cross-promo, podcast partnerships, long-horizon brands.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HOW WE WORK ────────────────────── -->
+  <section>
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">07 — Process</span>
+        <h2>How we work with partners</h2>
+      </div>
+      <span class="script">no surprises, no fluff</span>
+    </div>
+
+    <div class="demo-grid">
+      <div class="demo-card">
+        <h4>1 — Inquiry</h4>
+        <p style="font-size:0.92rem">DM or email with the rough scope: product, timing, budget range. We'll come back inside 3 business days with a fit assessment.</p>
+      </div>
+      <div class="demo-card">
+        <h4>2 — Brief + quote</h4>
+        <p style="font-size:0.92rem">Signed brief covering deliverables, timeline, usage rights, and exclusivity. 50% deposit at signing locks the calendar.</p>
+      </div>
+      <div class="demo-card">
+        <h4>3 — Production</h4>
+        <p style="font-size:0.92rem">We shoot, edit, caption, and post in our voice — not a script your agency wrote. One round of revisions before publish.</p>
+      </div>
+      <div class="demo-card">
+        <h4>4 — Recap</h4>
+        <p style="font-size:0.92rem">Within 14 days of campaign end: performance recap, screenshots, raw analytics export, and usage-rights confirmation in writing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ────────────────────────── -->
+  <div class="contact">
+    <div>
+      <span class="script">slide into the DMs <span class="bow-inline"><svg><use href="#bow"/></svg></span></span>
+      <h2>Let's make something rowdy.</h2>
+      <p style="margin-top:12px">If your brand wants in front of millennial moms in San Diego (and the half a million elsewhere) — start a conversation. We'll tell you fast whether it's a fit.</p>
+    </div>
+    <div class="contact-list">
+      <a href="https://instagram.com/rowdyymoms" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></svg>
+        </span>
+        <span>@rowdyymoms</span>
+      </a>
+      <a href="mailto:partnerships@rowdymoms.com">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span>partnerships@rowdymoms.com</span>
+        <span class="placeholder-tag">Coming soon</span>
+      </a>
+      <a href="#" style="pointer-events:none">
+        <span class="icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <span>rowdymoms.com</span>
+        <span class="placeholder-tag">Coming soon</span>
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    <span class="script">that's the vibe <span class="bow-inline"><svg><use href="#bow"/></svg></span></span>
+    Rowdy Moms San Diego · Media kit v1 · May 2026 · pulled from @rowdyymoms
+  </footer>
+
+</div>
+
+</body>
+</html>
