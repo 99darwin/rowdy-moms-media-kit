@@ -22,8 +22,56 @@
   }
 
   *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
   html,body{background:var(--cream);color:var(--espresso);font-family:"DM Sans","Poppins",system-ui,-apple-system,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
-  body{padding:64px 24px 96px}
+  body{padding:0 24px 96px}
+  /* Push anchor targets below the sticky nav */
+  section[id],div[id]{scroll-margin-top:80px}
+
+  /* ── STICKY NAV ─────────────────────── */
+  .site-nav{position:sticky;top:0;z-index:100;background:rgba(253,244,236,0.88);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--blush);margin:0 -24px 0;padding:14px 24px}
+  .nav-inner{max-width:1120px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px;position:relative}
+  .nav-mark{font-family:"Fraunces","Lora",serif;font-weight:800;color:var(--espresso);font-size:1.15rem;letter-spacing:-0.02em;text-decoration:none;display:flex;align-items:center;gap:8px;flex-shrink:0}
+  .nav-mark .nav-bow{display:inline-block;width:0.95em;height:0.72em;vertical-align:-0.06em}
+  .nav-mark .nav-bow svg{width:100%;height:100%;display:block}
+  .nav-mark em{font-style:italic;font-weight:600;color:var(--bow-pink);margin-left:1px}
+  .nav-links{display:flex;gap:20px;list-style:none;margin:0;padding:0;align-items:center}
+  .nav-links a{font-family:"DM Sans","Poppins",sans-serif;font-weight:500;font-size:0.85rem;color:var(--ink-60);text-decoration:none;transition:color .15s ease;white-space:nowrap;letter-spacing:0.01em}
+  .nav-links a:hover{color:var(--bow-pink)}
+  .nav-links a.cta{background:var(--espresso);color:#fff;padding:8px 14px;border-radius:999px;font-weight:600}
+  .nav-links a.cta:hover{background:var(--saddle-tan);color:#fff}
+
+  /* Burger toggle (hidden on desktop) */
+  .nav-toggle{position:absolute;opacity:0;pointer-events:none;width:0;height:0}
+  .burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:40px;height:40px;cursor:pointer;align-items:center;padding:0;background:transparent;border-radius:8px;transition:background .15s ease}
+  .burger:hover{background:rgba(58,38,32,.06)}
+  .burger span{display:block;width:22px;height:2px;background:var(--espresso);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+  .nav-toggle:focus-visible+.burger{outline:2px solid var(--bow-pink);outline-offset:2px}
+
+  @media(max-width:760px){
+    .site-nav{padding:10px 16px;margin:0 -24px}
+    .nav-inner{gap:10px}
+    .nav-mark{font-size:1rem}
+
+    /* Show burger, hide horizontal links */
+    .burger{display:flex}
+    .nav-links{display:none;position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;align-items:stretch;background:var(--cream);border:1px solid var(--blush);border-radius:14px;padding:8px;gap:0;box-shadow:0 18px 40px -20px rgba(58,38,32,.25)}
+    .nav-links li{width:100%}
+    .nav-links a{display:block;padding:14px 16px;font-size:1rem;color:var(--espresso);border-bottom:1px solid var(--blush);border-radius:8px}
+    .nav-links li:last-child a{border-bottom:0}
+    .nav-links a:hover{background:var(--blush);color:var(--espresso)}
+    .nav-links a.cta{background:var(--espresso);color:#fff;margin-top:6px;text-align:center}
+    .nav-links a.cta:hover{background:var(--saddle-tan)}
+
+    /* Open state */
+    .nav-toggle:checked~.nav-links{display:flex}
+    .nav-toggle:checked+.burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+    .nav-toggle:checked+.burger span:nth-child(2){opacity:0}
+    .nav-toggle:checked+.burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  }
+  /* First content section (cover) needs top padding restored since body lost it */
+  .wrap{padding-top:48px}
+  @media(max-width:680px){.wrap{padding-top:32px}}
   .wrap{max-width:1120px;margin:0 auto}
 
   h1,h2,h3,h4{font-family:"Fraunces","Lora","Playfair Display",Georgia,serif;color:var(--espresso);font-weight:600;letter-spacing:-0.01em}
@@ -250,10 +298,44 @@
     a{color:inherit;text-decoration:none}
     /* iOS PDF previewers rasterize soft box-shadows as hard rectangular halos around image cards. Strip in print. */
     .logo-card,.post,.case-photo,.shoot-strip .thumb,.event-strip .thumb{box-shadow:none}
+    /* Nav is screen-only */
+    .site-nav{display:none}
+    body{padding:0 16px}
+    .wrap{padding-top:0}
   }
 </style>
 </head>
-<body>
+<body id="top">
+
+<!-- Sticky site nav (screen only) -->
+<nav class="site-nav" aria-label="Section navigation">
+  <div class="nav-inner">
+    <a href="#top" class="nav-mark">Rowdy <em>moms</em><span class="nav-bow" aria-hidden="true"><svg><use href="#bow"/></svg></span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+    <label for="nav-toggle" class="burger" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </label>
+    <ul class="nav-links">
+      <li><a href="#audience">Audience</a></li>
+      <li><a href="#reach">Reach</a></li>
+      <li><a href="#content">Content</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#sponsorship">Sponsorship</a></li>
+      <li><a href="#partnerships">Partnerships</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact" class="cta">Work with us</a></li>
+    </ul>
+  </div>
+</nav>
+<script>
+  // Close mobile menu when any nav link is tapped
+  document.querySelectorAll('.nav-links a').forEach(function(a){
+    a.addEventListener('click', function(){
+      var t = document.getElementById('nav-toggle');
+      if (t) t.checked = false;
+    });
+  });
+</script>
 
 <!-- Reusable SVG bow (for PDF compatibility — no emoji font on print servers) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -310,7 +392,7 @@
   </div>
 
   <!-- ── AUDIENCE ───────────────────────── -->
-  <section>
+  <section id="audience">
     <div class="section-head">
       <div>
         <span class="eyebrow">01 — Who's watching</span>
@@ -361,7 +443,7 @@
   </section>
 
   <!-- ── REACH + GROWTH ─────────────────── -->
-  <section>
+  <section id="reach">
     <div class="section-head">
       <div>
         <span class="eyebrow">02 — Reach & growth</span>
@@ -417,7 +499,7 @@
   </section>
 
   <!-- ── CONTENT MIX ────────────────────── -->
-  <section>
+  <section id="content">
     <div class="section-head">
       <div>
         <span class="eyebrow">03 — Content</span>
@@ -478,7 +560,7 @@
   </section>
 
   <!-- ── CASE STUDY / EVENT ─────────────── -->
-  <section>
+  <section id="events">
     <div class="section-head">
       <div>
         <span class="eyebrow">04 — IRL</span>
@@ -571,7 +653,7 @@
   </section>
 
   <!-- ── EVENT SPONSORSHIP TIERS ────────── -->
-  <section>
+  <section id="sponsorship">
     <div class="section-head">
       <div>
         <span class="eyebrow">05 — Work with us · events</span>
@@ -667,7 +749,7 @@
   </section>
 
   <!-- ── BRAND & MEDIA PARTNERS ─────────── -->
-  <section>
+  <section id="partnerships">
     <div class="section-head">
       <div>
         <span class="eyebrow">06 — Work with us · brand + media</span>
@@ -728,7 +810,7 @@
   </section>
 
   <!-- ── HOW WE WORK ────────────────────── -->
-  <section>
+  <section id="process">
     <div class="section-head">
       <div>
         <span class="eyebrow">07 — Process</span>
@@ -758,7 +840,7 @@
   </section>
 
   <!-- ── CONTACT ────────────────────────── -->
-  <div class="contact">
+  <div class="contact" id="contact">
     <div>
       <span class="script">slide into the DMs <span class="bow-inline"><svg><use href="#bow"/></svg></span></span>
       <h2>Let's make something rowdy.</h2>
